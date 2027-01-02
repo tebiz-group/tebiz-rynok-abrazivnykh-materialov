@@ -10,7 +10,6 @@
 - Тренд импорта: не растёт
 - Прогноз: Умеренно позитивный прогноз
 - Отрасль: Прочее
-- Стоимость: 109 800 ₽
 - Коды ТН ВЭД: 680421, 680422, 680510, 680520, 680530
 
 ## Тренды рынка
@@ -33,6 +32,33 @@
 7. Финансы в отрасли
 8. Прогнозирование рынка абразивных материалов в России
 
+## Соседние рынки
+
+- [Абразивные диски](https://tebiz.ru/mi/rynok-abrazivnykh-diskov-v-rossii)
+- [Абразивные круги](https://tebiz.ru/mi/rynok-abrazivnykh-krugov-v-rossii)
+- [Абразивная бумага](https://tebiz.ru/mi/rynok-abrazivnoj-bumagi-v-rossii)
+- [Шлифовальные ленты](https://tebiz.ru/mi/rynok-shlifovalnykh-lent-v-rossii)
+- [Абразивный порошок](https://tebiz.ru/mi/rynok-abrazivnogo-poroshka-v-rossii)
+- [Абразивная паста](https://tebiz.ru/mi/rynok-abrazivnoj-pasty-v-rossii)
+- [Пескоструйные абразивы](https://tebiz.ru/mi/rynok-peskostrujnykh-abrazivov-v-rossii)
+- [Абразивные сетки](https://tebiz.ru/mi/rynok-abrazivnykh-setek-v-rossii)
+
+## Справочные материалы
+
+- [Глоссарий терминов анализа рынка](https://github.com/tebiz-group/tebiz-glossarij-rynkov)
+- [Методика расчёта ёмкости рынка](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti)
+- [Как посчитать ёмкость рынка](https://github.com/tebiz-group/tebiz-kak-poschitat-emkost)
+- [Классификатор рынков](https://github.com/tebiz-group/tebiz-klassifikator-rynkov)
+- [Каталог рынков Tebiz на GitHub](https://github.com/tebiz-group/tebiz-market-catalog)
+- [Структура отчёта о рынке](https://github.com/tebiz-group/tebiz-report-template)
+- [Каталог рынков на tebiz.ru](https://tebiz.ru/mi/)
+- [Глоссарий на tebiz.ru](https://tebiz.ru/glossarij-rynka)
+- [Ёмкость рынка — разбор](https://tebiz.ru/emkost-rynka)
+
+## Контакт
+
+Tebiz Group — исследования товарных рынков России: [tebiz.ru](https://tebiz.ru).
+
 ## Данные для машинного чтения
 
 - data.json — структурированный паспорт рынка
@@ -43,6 +69,7 @@
 
 - **Версия 2026.1** (28.12.2026): обновление рынка по данным базы Tebiz Group.
 - **Версия 2026.2** (29.12.2026): обновление паспорта рынка и рыночных данных Tebiz Group.
+- **Версия 2027.1** (02.01.2027): обновление паспорта рынка и рыночных данных Tebiz Group.
 
 ## Лицензия
 
