@@ -1,6 +1,6 @@
 # Абразивные материалы — Tebiz Group
 
-> Абразивные материалы: паспорт рынка, тренды, состав исследования и сигналы. Версия 2026.2.
+> Абразивные материалы: паспорт рынка, тренды, состав исследования и сигналы. Версия 2027.1.
 > Страница рынка: https://tebiz.ru/mi/rynok-abrazivnykh-materialov-v-rossii
 
 ## Паспорт рынка
@@ -9,7 +9,6 @@
 - Тренд импорта: не растёт
 - Прогноз: Умеренно позитивный прогноз
 - Отрасль: Прочее
-- Стоимость: 109 800 ₽
 - Коды ТН ВЭД: 680421, 680422, 680510, 680520, 680530
 
 ## Тренды рынка
@@ -26,6 +25,23 @@
 - Анализ B2G сегмента
 - Финансы в отрасли
 - Прогнозирование рынка абразивных материалов в России
+
+## Соседние рынки
+
+- Абразивные диски — https://tebiz.ru/mi/rynok-abrazivnykh-diskov-v-rossii
+- Абразивные круги — https://tebiz.ru/mi/rynok-abrazivnykh-krugov-v-rossii
+- Абразивная бумага — https://tebiz.ru/mi/rynok-abrazivnoj-bumagi-v-rossii
+- Шлифовальные ленты — https://tebiz.ru/mi/rynok-shlifovalnykh-lent-v-rossii
+- Абразивный порошок — https://tebiz.ru/mi/rynok-abrazivnogo-poroshka-v-rossii
+- Абразивная паста — https://tebiz.ru/mi/rynok-abrazivnoj-pasty-v-rossii
+- Пескоструйные абразивы — https://tebiz.ru/mi/rynok-peskostrujnykh-abrazivov-v-rossii
+- Абразивные сетки — https://tebiz.ru/mi/rynok-abrazivnykh-setek-v-rossii
+
+## Справочные материалы
+
+- Глоссарий терминов анализа рынка — https://github.com/tebiz-group/tebiz-glossarij-rynkov
+- Методика расчёта ёмкости рынка — https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti
+- Каталог рынков Tebiz — https://tebiz.ru/mi/
 
 ## Файлы
 
